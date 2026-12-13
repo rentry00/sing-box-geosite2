@@ -1,4 +1,84 @@
 {
-  "rules": [],
+  "rules": [
+    {
+      "domain": [
+        "ai.303580.xyz",
+        "api.ipify.org",
+        "bam.nr-data.net",
+        "fwa.lifesizecloud.com",
+        "mqtt.xbase.cloud",
+        "ncbi.nlm.nih.gov",
+        "pmc-oa-opendata.s3.amazonaws.com",
+        "router.bittorrent.com",
+        "stun.225284.xyz",
+        "stun.fitauto.ru",
+        "stun.freeswitch.org",
+        "stun.hot-chilli.net",
+        "stun.isp.net.au",
+        "stun.nextcloud.com",
+        "stun.radiojar.com",
+        "stun.sonetel.com",
+        "stun.syncthing.net",
+        "stun.voip.blackberry.com",
+        "v6.gh-proxy.org"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "tracker"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "broadinstitute.org",
+        "cancer.gov",
+        "cancerhotspots.org",
+        "cbioportal.org",
+        "cd120.info",
+        "cellosaurus.org",
+        "civicdb.org",
+        "clinicalgenome.org",
+        "clinicaltrials.gov",
+        "cpicpgx.org",
+        "crossref.org",
+        "cs.ut.ee",
+        "dgidb.org",
+        "duoqin.com",
+        "ebi.ac.uk",
+        "expasy.org",
+        "fda.gov",
+        "figshare.com",
+        "gtexportal.org",
+        "jax.org",
+        "kegg.jp",
+        "maayanlab.cloud",
+        "monarchinitiative.org",
+        "mssm.edu",
+        "mychem.info",
+        "mydisease.info",
+        "mygene.info",
+        "myteamspeak.com",
+        "myvariant.info",
+        "nih.gov",
+        "opencitations.net",
+        "opentargets.org",
+        "orcid.org",
+        "pharmacodb.com",
+        "pharmgkb.org",
+        "proteinatlas.org",
+        "qing-yu.top",
+        "reactome.org",
+        "semanticscholar.org",
+        "sentry.io",
+        "steelseries.com",
+        "string-db.org",
+        "teamspeak.com",
+        "thegencc.org",
+        "tmspk.net",
+        "uniprot.org",
+        "wikipathways.org"
+      ]
+    }
+  ],
   "version": 2
 }
