@@ -4,32 +4,18 @@
       "domain_keyword": [
         "-spotify-com",
         "-tiktokcdn-com",
-        "abematv.akamaized.net",
-        "anthropic",
         "apiproxy-device-prod-nlb",
         "avoddashs",
         "bbcfmt",
-        "claude",
-        "discovery.uplynk.com",
         "dualstack.apiproxy",
         "dualstack.ichnaea-web",
-        "hamivideo.cdn.hinet.net",
-        "hbogoasia",
-        "japonx",
-        "japronx",
         "jooxweb-api",
         "netflixdnstest",
-        "nivod",
         "nowtv100",
-        "olevod",
         "rthklive",
-        "spotify",
-        "tiktokcdn",
-        "ttvnw",
         "tvbanywhere",
         "uk-live",
-        "voddazn",
-        "youtube"
+        "voddazn"
       ]
     }
   ],
